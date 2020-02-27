@@ -1,4 +1,4 @@
-If you allocate large amounts of contiguous memory it may beneficial to use larger pages to consume fewer page table entries and reduce pressure on the TLB. For example a page size of 2 MiB uses 500 times fewer page table entries than the default page size of 4 KiB.
+If you allocate large amounts of contiguous memory it may beneficial to use larger [pages](https://en.wikipedia.org/wiki/Page_(computer_memory)) to consume fewer page table entries and reduce pressure on the TLB. For example a page size of 2 MiB uses 500 times fewer page table entries than the default page size of 4 KiB.
 
 Large pages differ by operating system but is usually supported through `mmap`.
 
