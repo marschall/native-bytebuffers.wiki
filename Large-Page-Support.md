@@ -18,7 +18,9 @@ try {
 }
 ```
 
-Setting up a large page pool is a bit more involved
+Setting up a large page pool is a bit more involved.
+
+### Setting up Permissions
 
 First you need to create a group for shared memory usage. Here we call it `hugetlb_shm`.
 
@@ -35,6 +37,17 @@ getent group hugetlb_shm
 to get the gid. Then configure the gid under ´vm.hugetlb_shm_group ´ in `/etc/sysctl.conf`, here our gid is 1001.
 ```
 vm.hugetlb_shm_group = 1001
+```
+
+### Setting up Pools
+
+```
+# minimum of 16 MB of 2 MB pages
+hugeadm --pool-pages-min=2M:8
+```
+```
+# maximum of 2 GB of 2 MB pages
+hugeadm --pool-pages-max=2M:1024
 ```
 
 ### See also
