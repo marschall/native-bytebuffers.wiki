@@ -2,6 +2,14 @@ If you allocate large amounts of contiguous memory it may beneficial to use larg
 
 Large pages differ by operating system but is usually supported through `mmap`.
 
+## Linux
+
+Linux supports large pages through [HugeTLB Pages](https://www.kernel.org/doc/html/latest/admin-guide/mm/hugetlbpage.html)
+
+* [Huge pages part 2: Interfaces](https://lwn.net/Articles/375096/)
+* [Huge pages part 3: Administration](https://lwn.net/Articles/376606/)
+* [Hugepages und the Debian Wiki](https://wiki.debian.org/Hugepages)
+
 ## macOS
 
 macOS calls their large pages "superpages", it should work out of the box.
