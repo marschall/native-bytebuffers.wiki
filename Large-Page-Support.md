@@ -37,6 +37,7 @@ to get the gid. Then configure the gid under ´vm.hugetlb_shm_group ´ in `/etc/
 vm.hugetlb_shm_group = 1001
 ```
 
+### See also
 
 * [Huge pages part 2: Interfaces](https://lwn.net/Articles/375096/)
 * [Huge pages part 3: Administration](https://lwn.net/Articles/376606/)
