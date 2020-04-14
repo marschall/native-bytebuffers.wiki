@@ -42,11 +42,11 @@ vm.hugetlb_shm_group = 1001
 ### Setting up Pools
 
 ```
-# minimum of 16 MB of 2 MB pages
+# minimum of 8 2MB pages with a total size of 16MB
 hugeadm --pool-pages-min=2M:8
 ```
 ```
-# maximum of 2 GB of 2 MB pages
+# maximum of 1024 2MB pages with a total size of 2GB
 hugeadm --pool-pages-max=2M:1024
 ```
 
