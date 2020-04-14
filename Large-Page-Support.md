@@ -34,7 +34,7 @@ use
 getent group hugetlb_shm
 ```
 
-to get the gid. Then configure the gid under ´vm.hugetlb_shm_group ´ in `/etc/sysctl.conf`, here our gid is 1001.
+to get the gid. Then configure the gid under `vm.hugetlb_shm_group` in `/etc/sysctl.conf`, here our gid is 1001.
 ```
 vm.hugetlb_shm_group = 1001
 ```
